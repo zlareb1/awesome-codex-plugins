@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-codex-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "total": 605,
   "categories": [
     "Development & Workflow",
@@ -1931,7 +1931,7 @@
       "description": "Review the screens Codex changed on screenshots and send approvals and marked areas back to the session.",
       "category": "Development & Workflow",
       "source": "awesome-codex-plugins",
-      "install_url": "https://raw.githubusercontent.com/dbalas/preview-lab/HEAD/plugin.json"
+      "install_url": "https://raw.githubusercontent.com/dbalas/preview-lab/HEAD/plugins/preview-lab/plugin.json"
     },
     {
       "name": "Prewalk",
@@ -4815,7 +4815,7 @@
       "description": "Places real outbound phone calls to US businesses (bookings, inquiries, quotes) through the PlaceCall API and returns the outcome and transcript.",
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
-      "install_url": "https://raw.githubusercontent.com/voygr-tech/placecall/HEAD/.codex-plugin/plugin.json"
+      "install_url": "https://raw.githubusercontent.com/voygr-tech/placecall/HEAD/plugin.json"
     },
     {
       "name": "Plinth",

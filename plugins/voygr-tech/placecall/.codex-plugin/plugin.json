@@ -4,7 +4,6 @@
   "description": "PlaceCall makes AI phone calls that book, confirm, and reach US businesses. It places a real outbound call and returns a structured outcome plus a full transcript. Sign in on first use, no API key needed.",
   "author": {
     "name": "VOYGR",
-    "email": "support@voygr.tech",
     "url": "https://voygr.tech"
   },
   "homepage": "https://github.com/voygr-tech/placecall",
@@ -19,7 +18,6 @@
     "reservations",
     "appointments"
   ],
-  "skills": "./skills/",
   "interface": {
     "displayName": "PlaceCall",
     "shortDescription": "Real phone calls to businesses",
@@ -40,10 +38,6 @@
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
   },
-  "mcpServers": {
-    "placecall": {
-      "type": "http",
-      "url": "https://api.voygr.tech/mcp"
-    }
-  }
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
 }

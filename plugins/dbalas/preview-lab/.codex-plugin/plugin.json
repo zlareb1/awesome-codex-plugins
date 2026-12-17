@@ -5,8 +5,8 @@
   "author": {
     "name": "dbalas"
   },
-  "homepage": "https://github.com/dbalas/preview-lab",
-  "repository": "https://github.com/dbalas/preview-lab",
+  "homepage": "https://github.com/dbalas/dbalas-skills/tree/main/plugins/preview-lab",
+  "repository": "https://github.com/dbalas/dbalas-skills",
   "license": "MIT",
   "keywords": [
     "ui",

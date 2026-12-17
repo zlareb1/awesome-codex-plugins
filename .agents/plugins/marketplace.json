@@ -4701,7 +4701,7 @@
       },
       "category": "Tools & Integrations",
       "description": "Typed, tested functions for live websites like LinkedIn, YouTube and Amazon, from Codex. Start with a free $10.",
-      "icon": "./plugins/bowmark-ai/plugin/assets/icon.svg"
+      "icon": "./plugins/bowmark-ai/plugin/assets/icon.png"
     },
     {
       "name": "brewpage",
